@@ -1,0 +1,6 @@
+{
+  "name": "Windows 10 Simulator",
+  "description": "A Windows 10 simulator with authentic desktop, multi-window apps, and a separated virtual mouse pointer controller.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
